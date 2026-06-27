@@ -17,7 +17,7 @@
         href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
         rel="stylesheet">
         <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/fon-awesome/6.5.1/css/all.min.css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     </head>
 
 
@@ -117,6 +117,47 @@
             </div>
         </section>
 
+        <section class="reviews" id="reviews">
+            <h1>Ulasan Pelanggan</h1>
+            <p class="review-subtitle">
+                Terimakasih atas kepercayaan anda kepada ABaDi Cake n Cookie's
+            </p>
+            <div class="review-summary">
+                <h2><span id="averageRating">5.0</span>⭐</h2>
+                <p><span id="totalReviews">0</span>Ulasan</p>
+            </div>
+
+            <form id="reviewForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Nama Anda"
+                    required
+                >
+
+                <select id="rating" required>
+                    <option value="">Pilih Rating</option>
+                    <option value="5">⭐⭐⭐⭐⭐ (5)</option>
+                    <option value="4">⭐⭐⭐⭐ (4)</option>
+                    <option value="3">⭐⭐⭐ (3)</option>
+                    <option value="2">⭐⭐ (2)</option>
+                    <option value="1">⭐ (1)</option>
+                </select>
+
+                <textarea
+                    id="comment"
+                    placeholder="Bagikan Pengalaman Anda"
+                    required
+                ></textarea>
+                <button type="submit">
+                        Kirim Ulasan
+                </button>
+            </form>
+
+            <div id="reviewContainer"></div>
+        </section>
+
         <footer id="contact">
             <div class="footer-container">
                 <div class="footer-brand">
@@ -151,6 +192,7 @@
         </footer>
         <script 
         src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-        <script src="script.js"></script>
+
+        <script type="module" src="script.js"></script>
     </body>
 </html>
